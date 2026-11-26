@@ -164,6 +164,9 @@ internal static class Program
         sc.AddSingleton<ISketchService>(sp    => new SketchService(sp.GetRequiredService<ISwConnectionManager>()));
         sc.AddSingleton<IFeatureService>(sp   => new FeatureService(sp.GetRequiredService<ISwConnectionManager>()));
         sc.AddSingleton<IAssemblyService>(sp  => new AssemblyService(sp.GetRequiredService<ISwConnectionManager>()));
+        sc.AddSingleton<IModelParameterService, ModelParameterService>();
+        sc.AddSingleton<IToolboxService, ToolboxService>();
+        sc.AddSingleton<IModelingJobService, ModelingJobService>();
         sc.AddSingleton<IWorkflowStageLogger, ServerLogWorkflowStageLogger>();
         sc.AddSingleton<IWorkflowService>(sp  => new WorkflowService(
             sp.GetRequiredService<IDocumentService>(),
@@ -192,6 +195,9 @@ internal static class Program
         builder.Services.AddSingleton(sharedSvc.GetRequiredService<IFeatureService>());
         builder.Services.AddSingleton(sharedSvc.GetRequiredService<IAssemblyService>());
         builder.Services.AddSingleton(sharedSvc.GetRequiredService<IWorkflowService>());
+        builder.Services.AddSingleton(sharedSvc.GetRequiredService<IModelParameterService>());
+        builder.Services.AddSingleton(sharedSvc.GetRequiredService<IToolboxService>());
+        builder.Services.AddSingleton(sharedSvc.GetRequiredService<IModelingJobService>());
 
         builder.Services.AddTransient<SolidWorksMcpApp.Tools.ConnectionTools>();
         builder.Services.AddTransient<SolidWorksMcpApp.Tools.DocumentTools>();
@@ -199,9 +205,10 @@ internal static class Program
         builder.Services.AddTransient<SolidWorksMcpApp.Tools.SketchTools>();
         builder.Services.AddTransient<SolidWorksMcpApp.Tools.FeatureTools>();
         builder.Services.AddTransient<SolidWorksMcpApp.Tools.AssemblyTools>();
+        builder.Services.AddTransient<SolidWorksMcpApp.Tools.AutomationTools>();
 
         builder.Services
-            .AddMcpServer()
+            .AddMcpServer(options => options.ServerInstructions = ModelingPreferences.ServerInstructions)
             .WithStreamServerTransport(pipeStream, pipeStream)   // bidirectional pipe
             .WithToolsFromAssembly();
 

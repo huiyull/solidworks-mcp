@@ -26,6 +26,7 @@ public class ConnectionTools(StaDispatcher sta, ISwConnectionManager connection)
             return new
             {
                 connected = connection.IsConnected,
+                modelingPreferences = ModelingPreferences.Snapshot(),
                 connectionAttempt = connection.LastConnectionAttempt,
                 compatibility,
                 connectionVersionCheck = compatibility?.ConnectionVersionCheck,

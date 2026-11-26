@@ -26,6 +26,10 @@
   </ItemGroup>
 
   <!-- SolidWorks COM references - uncomment when SW is installed -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\AGENTS.md" LogicalName="SolidWorksBridge.ModelingAgents.md" />
+  </ItemGroup>
+
   <!--
   <ItemGroup>
     <COMReference Include="SldWorks">

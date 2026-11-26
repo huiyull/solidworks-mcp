@@ -2,6 +2,8 @@
 
 语言切换：[English](./README.md) | 简体中文
 
+本地自动化扩展：参见 [Toolbox、参数读写、批量作业和交付说明](docs/automation.zh-CN.md)。
+
 SolidWorks MCP Server 用来把本机 SolidWorks 能力暴露成一个仅限 Windows 的 MCP 服务。
 
 这个项目对外只交付一个可执行文件：`SolidWorksMcpApp.exe`。

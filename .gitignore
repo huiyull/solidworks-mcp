@@ -22,6 +22,10 @@ Thumbs.db
 # Logs
 *.log
 
+# Python caches
+__pycache__/
+*.py[cod]
+
 # Package artifacts
 artifacts/
 

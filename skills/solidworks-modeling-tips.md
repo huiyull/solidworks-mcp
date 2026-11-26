@@ -1,5 +1,9 @@
 # SolidWorks 建模技巧（Skill Notes）
 
+执行建模前必须遵循仓库根目录 [AGENTS.md](../AGENTS.md)。其中的三视图/全部剖面验收、尺寸依据、实体引用、正确拉伸拼接与可编辑性要求优先于本技巧清单。规则还会嵌入 MCP 初始化提示、连接结果与建模偏好；提示并不代替几何验收。
+
+本次官方讲师资料检索与归纳见 [modeling-research.md](modeling-research.md)。
+
 > 目的：把常用的 SOLIDWORKS 建模“稳定性/可维护性/效率”技巧整理成可复用清单；内容为基于公开教程的归纳总结（非逐字摘录）。
 
 ## 1) 草图与设计意图（Design Intent）

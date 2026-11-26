@@ -2,6 +2,8 @@
 
 Language: English | [简体中文](./README.zh-CN.md)
 
+Local automation extension: [Toolbox, parameter editing, checkpointed batches and delivery (Chinese)](docs/automation.zh-CN.md).
+
 SolidWorks MCP Server exposes local SolidWorks automation as a Windows-only MCP server.
 
 This project ships as a single user-facing executable: `SolidWorksMcpApp.exe`.

@@ -42,6 +42,7 @@
     <Compile Include="..\..\app\SolidWorksMcpApp\Tools\SketchTools.cs" Link="AppShared\Tools\SketchTools.cs" />
     <Compile Include="..\..\app\SolidWorksMcpApp\Tools\ToolArgumentParsing.cs" Link="AppShared\Tools\ToolArgumentParsing.cs" />
     <Compile Include="..\..\app\SolidWorksMcpApp\Tools\WorkflowTools.cs" Link="AppShared\Tools\WorkflowTools.cs" />
+    <Compile Include="..\..\app\SolidWorksMcpApp\Tools\AutomationTools.cs" Link="AppShared\Tools\AutomationTools.cs" />
   </ItemGroup>
 
 </Project>
